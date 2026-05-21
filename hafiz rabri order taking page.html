@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HAFIZ RABRI HOUSE - Order Page</title>
+<style>
+  /* Traditional warm yellow theme */
+  body {
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif, Arial, sans-serif;
+    background: #fff9e2;
+    color: #663300;
+    margin: 20px;
+  }
+  h1, h2 {
+    color: #cc9900;
+    text-align: center;
+    text-shadow: 1px 1px 3px #996600;
+  }
+  h2 {
+    margin-top: 40px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+    background: #fff7b2;
+    box-shadow: 1px 1px 5px #cc9900;
+  }
+  th, td {
+    border: 1px solid #cc9900;
+    padding: 8px 12px;
+    text-align: center;
+    font-size: 1em;
+  }
+  th {
+    background-color: #f4da6c;
+    font-weight: bold;
+  }
+  input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #cc9900;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+    color: #663300;
+    background: #fffceb;
+  }
+  input[type="number"]:focus {
+    outline: 2px solid #cc9900;
+  }
+  #total {
+    font-weight: bold;
+    font-size: 1.4em;
+    text-align: right;
+    margin-top: 10px;
+    color: #b37400;
+    text-shadow: 1px 1px 2px #663300;
+  }
+  button {
+    display: block;
+    margin: 25px auto;
+    background-color: #cc9900;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px #996600;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #b37400;
+  }
+  /* Right to left for Urdu text alignment */
+  .urdu {
+    direction: rtl;
+    font-size: 1.1em;
+  }
+  .category-title {
+    padding: 10px 0;
+    font-size: 1.25em;
+    font-weight: 900;
+    color: #a16300;
+    text-shadow: 1px 1px 2px #663300;
+    border-bottom: 2px solid #cc9900;
+  }
+</style>
+</head>
+<body>
+
+<h1>HAFIZ RABRI HOUSE</h1>
+
+<form id="orderForm">
+
+  <!-- Special Souvenirs -->
+  <div class="category-title urdu">خصوصی سوغات (Special Souvenirs)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">اسپیشل تازہ ربڑی (Special Taza Rabri)</td><td>Rs. 1400 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1400" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">مکس مٹھائی (Mix Mithai)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">اسپیشل پھیکا ماوا (Special Fika Mawa)</td><td>Rs. 1420 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1420" data-unit="kg" /></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Mix Mithai & Halwa -->
+  <div class="category-title urdu">اسپیشل مکس مٹھائی / حلوہ (Special Mix Mithai & Halwa)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">پستہ حلوہ (Pista Halwa)</td><td>Rs. 3200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="3200" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">اخروٹ حلوہ (Akhrot Halwa)</td><td>Rs. 2200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2200" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">سوہن حلوہ (Sohan Halwa)</td><td>Rs. 2200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2200" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">انڈے کا قلا قند (Anday Ka Qalaqand)</td><td>Rs. 2200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2200" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">پنجیری (Panjeeri)</td><td>Rs. 2200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2200" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">پستہ برفی (Pista Barfi)</td><td>Rs. 2200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2200" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">انناس برفی (Ananas Barfi)</td><td>Rs. 2200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2200" data-unit="kg" /></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Cakes and Biscuits -->
+  <div class="category-title urdu">کیک اور بسکٹ (Cakes and Biscuits)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">ڈرائی فروٹ کیک (Dry Fruit Cake)</td><td>Rs. 750 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="750" data-unit="pound" /></td></tr>
+      <tr><td class="urdu">کافی چاکلیٹ کیک (Coffee Chocolate Cake)</td><td>Rs. 700 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="700" data-unit="pound" /></td></tr>
+      <tr><td class="urdu">بسکٹ (Biscuit)</td><td>Rs. 1400 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1400" data-unit="kg" /></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Mix Mithai -->
+  <div class="category-title urdu">مکس مٹھائی (Mix Mithai)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">حلوہ گاجر (Halwa Gajar)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">قلا قند (Qalaqand)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg" /></td></tr>
+      <tr><td class="urdu">لوکی قلا قند (Lauki Qalaqand)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">دودھ کا قلا قند (Doodh Ka Qalaqand)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">بنگالی قلا قند (Bengali Qalaqand)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">چاکلیٹ برفی (Chocolate Barfi)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">برفی (Barfi)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">گلابی چم چم (Gulabi Chum Chum)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Traditional Mithai -->
+  <div class="category-title urdu">مٹھائیاں (Traditional Mithai)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">گلاب جامن (Gulab Jamun)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">دل پسند (Dil Pasand)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">چم چم (Chum Chum)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">پتیسہ (Patisa)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">ملک پتیسہ (Milk Patisa)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">بالو شاہی (Balushahi)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">لڈو موتی چور (Laddoo Moti Choor)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">پیٹھا (Petha)</td><td>Rs. 900 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="900" data-unit="kg"/></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Sugar-Free Sweets -->
+  <div class="category-title urdu">شوگر فری مٹھائیاں (Sugar-Free Sweets)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">شوگر فری قلا قند (Sugar-Free Qalaqand)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">شوگر فری حبشی حلوہ (Sugar-Free Habshi Halwa)</td><td>Rs. 1500 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1500" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">شوگر فری تازہ ربڑی (Sugar-Free Taza Rabri)</td><td>Rs. 1400 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1400" data-unit="kg"/></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Cold Delicacies & Dairy -->
+  <div class="category-title urdu">ٹھنڈی سوغات (Cold Delicacies & Dairy)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">رس ملائی (Rasmalai)</td><td>Rs. 1400 per dozen</td><td><input type="number" min="0" step="1" value="0" data-price="1400" data-unit="dozen"/></td></tr>
+      <tr><td class="urdu">رس ملائی کپ (Rasmalai Cup)</td><td>Rs. 260 per cup</td><td><input type="number" min="0" step="1" value="0" data-price="260" data-unit="cup"/></td></tr>
+      <tr><td class="urdu">پائن ایپل رس گلے (Pineapple Rasgulla)</td><td>Rs. 1440 per dozen</td><td><input type="number" min="0" step="1" value="0" data-price="1440" data-unit="dozen"/></td></tr>
+      <tr><td class="urdu">ٹرائیفل (Trifle)</td><td>Rs. 275 per cup</td><td><input type="number" min="0" step="1" value="0" data-price="275" data-unit="cup"/></td></tr>
+      <tr><td class="urdu">دودھ کی بوتل (Doodh Ki Bottle)</td><td>Rs. 170 per bottle</td><td><input type="number" min="0" step="1" value="0" data-price="170" data-unit="bottle"/></td></tr>
+      <tr><td class="urdu">خالص دیسی گھی (Khalis Desi Ghee)</td><td>Rs. 2600 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2600" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">خالص مکھن (Khalis Makhan)</td><td>Rs. 2200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="2200" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">نمکو پیکٹ (Nimko Packet 125g)</td><td>Rs. 180 per 125g</td><td><input type="number" min="0" step="1" value="0" data-price="180" data-unit="packet"/></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Bakery Items, Cakes, Pastries & Honey -->
+  <div class="category-title urdu">بیکری، کیک، پیسٹری اور شہد (Bakery Items, Cakes, Pastries & Honey)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Item / شے</th>
+        <th>Price / قیمت</th>
+        <th>Quantity / مقدار</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="urdu">ڈرائی فروٹ کیک (Dry Fruit Cake)</td><td>Rs. 750 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="750" data-unit="pound"/></td></tr>
+      <tr><td class="urdu">میکرون کیک (Macaron Cake)</td><td>Rs. 750 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="750" data-unit="pound"/></td></tr>
+      <tr><td class="urdu">پائن ایپل فریش کریم کیک (Pineapple Fresh Cream Cake)</td><td>Rs. 750 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="750" data-unit="pound"/></td></tr>
+      <tr><td class="urdu">بلیک فارسٹ کیک (Black Forest Cake)</td><td>Rs. 750 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="750" data-unit="pound"/></td></tr>
+      <tr><td class="urdu">کافی کیک (Coffee Cake)</td><td>Rs. 700 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="700" data-unit="pound"/></td></tr>
+      <tr><td class="urdu">چاکلیٹ کیک (Chocolate Cake)</td><td>Rs. 700 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="700" data-unit="pound"/></td></tr>
+      <tr><td class="urdu">کریم کیک (Cream Cake)</td><td>Rs. 700 per pound</td><td><input type="number" min="0" step="0.1" value="0" data-price="700" data-unit="pound"/></td></tr>
+      <tr><td class="urdu">مکس بسکٹس / شوگر فری بسکٹ (Mix Biscuits / Sugar-Free Biscuit)</td><td>Rs. 1400 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1400" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">کیک رسک (Cake Rusk)</td><td>Rs. 1400 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1400" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">کھارے (Puff)</td><td>Rs. 1000 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1000" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">مفنز کیک / گلاس ڈالر کیک (Muffins Cake / Glass Dollar Cake)</td><td>Rs. 400 per dozen</td><td><input type="number" min="0" step="1" value="0" data-price="400" data-unit="dozen"/></td></tr>
+      <tr><td class="urdu">پان کیک - حیدرآبادی (Pan Cake - Hyderabadi)</td><td>Rs. 450 per dozen</td><td><input type="number" min="0" step="1" value="0" data-price="450" data-unit="dozen"/></td></tr>
+      <tr><td class="urdu">پلین کیک (Plain Cake)</td><td>Rs. 300 per piece</td><td><input type="number" min="0" step="1" value="0" data-price="300" data-unit="piece"/></td></tr>
+      <tr><td class="urdu">فروٹ کیک (Fruit Cake)</td><td>Rs. 320 per piece</td><td><input type="number" min="0" step="1" value="0" data-price="320" data-unit="piece"/></td></tr>
+      <tr><td class="urdu">کافی & چاکلیٹ پیسٹری (Coffee & Chocolate Pastry)</td><td>Rs. 100 per piece</td><td><input type="number" min="0" step="1" value="0" data-price="100" data-unit="piece"/></td></tr>
+      <tr><td class="urdu">پائن ایپل پیسٹری (Pineapple Pastry)</td><td>Rs. 100 per piece</td><td><input type="number" min="0" step="1" value="0" data-price="100" data-unit="piece"/></td></tr>
+      <tr><td class="urdu">فارمی شہد (Farm Honey)</td><td>Rs. 1800 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="1800" data-unit="kg"/></td></tr>
+      <tr><td class="urdu">بیری کا شہد (Berry Honey)</td><td>Rs. 4200 per kg</td><td><input type="number" min="0" step="0.1" value="0" data-price="4200" data-unit="kg"/></td></tr>
+    </tbody>
+  </table>
+
+  <div id="total">Grand Total: Rs 0</div>
+
+  <button type="button" onclick="sendToWhatsApp()">Order Now via WhatsApp</button>
+
+</form>
+
+<script>
+  const inputs = document.querySelectorAll('input[type="number"]');
+  const totalDisplay = document.getElementById('total');
+
+  function calculateTotal() {
+    let grandTotal = 0;
+    inputs.forEach(input => {
+      const price = Number(input.dataset.price);
+      const qty = Number(input.value);
+      if (!isNaN(price) && !isNaN(qty)) {
+        grandTotal += price * qty;
+      }
+    });
+    totalDisplay.textContent = "Grand Total: Rs " + grandTotal.toFixed(2);
+    return grandTotal;
+  }
+
+  inputs.forEach(input => {
+    input.addEventListener('input', calculateTotal);
+  });
+
+  function sendToWhatsApp() {
+    let orderLines = [];
+    inputs.forEach(input => {
+      const qty = Number(input.value);
+      if(qty > 0){
+        const row = input.closest('tr');
+        const itemName = row.cells[0].innerText;
+        const price = Number(input.dataset.price);
+        const unit = input.dataset.unit;
+        const amount = (price * qty).toFixed(2);
+        orderLines.push(`${itemName} - ${qty} ${unit} x Rs ${price} = Rs ${amount}`);
+      }
+    });
+
+    if(orderLines.length === 0){
+      alert("Please select at least one item before sending the order.");
+      return;
+    }
+
+    const total = calculateTotal().toFixed(2);
+    // Urdu message heading with traditional decorations
+    let msg = `*HAFIZ RABRI HOUSE - آڈر*\n\n`;
+    msg += orderLines.join('\n') + `\n\n*Grand Total: Rs ${total}*`;
+
+    // Encoding message for URL
+    const encodedMsg = encodeURIComponent(msg);
+    const whatsappNumber = "923456577775"; // your WhatsApp number, no '+' sign
+    const url = `https://wa.me/${whatsappNumber}?text=${encodedMsg}`;
+
+    window.open(url, '_blank');
+  }
+
+  // Initial calculation at load
+  calculateTotal();
+</script>
+
+</body>
+</html>
